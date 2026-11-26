@@ -30,4 +30,8 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0001-7197-8928"
   journal: "IEEE Access"
   year: 2026
-  notes: "Accepted 13 November 2026, manuscript Access-2026-47170. Volume, pages and DOI to be added when the Early Access version is posted."
+  volume: 14
+  start: 182424
+  end: 182447
+  doi: "10.1109/ACCESS.2026.3754761"
+  url: "https://doi.org/10.1109/ACCESS.2026.3754761"

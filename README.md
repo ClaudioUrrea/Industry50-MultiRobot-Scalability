@@ -5,10 +5,8 @@ Companion repository for
 > C. Urrea, "Simulation-Based Scalability Assessment of Multi-Robot Industry 5.0
 > Human-Centric Cells: Coordination-Efficiency Modeling, Bottleneck
 > Identification, and Triple-Bottom-Line Screening in a Physics-Based Digital
-> Twin," *IEEE Access*, 2026.
-
-Accepted 13 November 2026 (manuscript Access-2026-47170). The article DOI is
-added here once the Early Access version is posted.
+> Twin," *IEEE Access*, vol. 14, pp. 182424–182447, 2026.
+> <https://doi.org/10.1109/ACCESS.2026.3754761>
 
 Data deposit: <https://doi.org/10.6084/m9.figshare.33090107>
 
